@@ -16,6 +16,9 @@ def revenue_per_product(rows):
 def nama_saya_affa():
     print("HALO NAmA SAYA AFFA")
 
+def calculate_mbg():
+    print("MBG OKE")
+
 
 if __name__ == "__main__":
     rows = load()
