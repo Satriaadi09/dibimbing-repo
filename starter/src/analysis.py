@@ -13,6 +13,9 @@ def revenue_per_product(rows):
         total[r["product"]] += int(r["qty"]) * int(r["price"])
     return dict(total)
 
+def nama_saya_affa():
+    print("HALO NAmA SAYA AFFA")
+
 
 if __name__ == "__main__":
     rows = load()
